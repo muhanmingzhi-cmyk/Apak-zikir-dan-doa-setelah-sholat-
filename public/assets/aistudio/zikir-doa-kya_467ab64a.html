@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zikir dan Doa Setelah Salat bersama Kya</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Noto+Naskh+Arabic:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFF0F5;--card:#FFFFFF;--ink:#4A1030;--deep:#C2185B;--mid:#F06292;--soft:#F8BBD0;--sun:#FFD54F;--ok:#2E9E6B;--bad:#D84343;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2B0A1B;--card:#431230;--ink:#FFE4EF;--deep:#FF8FB8;--mid:#E0508A;--soft:#6B1F49;--sun:#FFD54F}}
+:root[data-theme="dark"]{--bg:#2B0A1B;--card:#431230;--ink:#FFE4EF;--deep:#FF8FB8;--mid:#E0508A;--soft:#6B1F49;--sun:#FFD54F}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Baloo 2","Trebuchet MS",system-ui,sans-serif;font-size:18px;line-height:1.4}
+.wrap{max-width:960px;margin:0 auto;padding:16px}
+h1,h2,h3{margin:0;line-height:1.15}
+h1{font-size:clamp(28px,6vw,48px);color:var(--deep);font-weight:800}
+.ar{font-family:"Noto Naskh Arabic","Traditional Arabic",serif;font-size:clamp(30px,6vw,52px);direction:rtl;line-height:1.6;color:var(--deep)}
+button{font:inherit;cursor:pointer;border:0;border-radius:20px;padding:14px 22px;color:#fff;background:var(--deep);font-weight:700;box-shadow:0 5px 0 rgba(0,0,0,.18);transition:transform .1s}
+button:active{transform:translateY(4px);box-shadow:0 1px 0 rgba(0,0,0,.18)}
+button:focus-visible{outline:4px solid var(--sun);outline-offset:2px}
+button.alt{background:var(--soft);color:var(--ink)}
+.home{text-align:center;padding-top:8px}
+.home p{margin:8px 0 18px}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px}
+.menu button{padding:26px 16px;font-size:24px;border-radius:28px}
+.menu small{display:block;font-weight:500;font-size:15px;opacity:.9}
+.view{display:none}.view.on{display:block}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}
+.stage{background:var(--card);border:4px solid var(--soft);border-radius:32px;padding:18px;min-height:380px;display:grid;grid-template-columns:150px 1fr;gap:16px;align-items:center;overflow:hidden}
+@media(max-width:560px){.stage{grid-template-columns:1fr;text-align:center}.stage svg{margin:0 auto}}
+.stage svg{width:150px;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.hand{transition:transform .8s}.pray .hand.l{transform:translate(18px,-34px)}.pray .hand.r{transform:translate(-18px,-34px)}
+.eye{animation:blink 4s infinite;transform-origin:center;transform-box:fill-box}
+@keyframes blink{95%,100%{transform:scaleY(.1)}}
+.say{background:var(--soft);border-radius:24px;padding:14px 18px;font-size:clamp(18px,3.4vw,26px);animation:pop .5s}
+@keyframes pop{from{transform:scale(.9);opacity:0}}
+.zk{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:12px}
+.zk div{background:var(--card);border:3px solid var(--mid);border-radius:20px;padding:8px;text-align:center;opacity:.35;transition:.3s}
+.zk div.hi{opacity:1;transform:scale(1.05);border-color:var(--sun);box-shadow:0 0 0 4px var(--sun);animation:beat .6s 2}
+@keyframes beat{50%{transform:scale(1.12)}}
+.zk .ar{font-size:34px}
+.big{font-size:60px;animation:bob 2s infinite}
+.bar{height:12px;background:var(--soft);border-radius:8px;margin:14px 0;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--deep)}
+.bar i.run{animation:fill var(--d,14s) linear forwards}
+@keyframes fill{to{width:100%}}
+.ctrl{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.q{background:var(--card);border:4px solid var(--soft);border-radius:28px;padding:20px;text-align:center}
+.q h2{font-size:clamp(22px,4.5vw,34px);margin:6px 0 16px}
+.opts{display:grid;gap:12px}
+.opts button{font-size:clamp(18px,3.6vw,26px);background:var(--mid);padding:18px}
+.opts button.right{background:var(--ok)}.opts button.wrong{background:var(--bad);animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.fb{min-height:36px;font-weight:700;font-size:22px;margin-top:12px}
+.score{font-weight:800;color:var(--deep)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cols button{width:100%;margin-bottom:12px;background:var(--mid);font-size:clamp(15px,3vw,22px);padding:16px 10px}
+.cols button.sel{background:var(--sun);color:#4A1030}
+.cols button.done{background:var(--ok);opacity:.85;pointer-events:none}
+.boxes{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.boxes button{font-size:clamp(28px,7vw,52px);padding:24px 0;border-radius:24px;background:var(--mid)}
+.boxes button.ok{background:var(--ok)}.boxes button.no{background:var(--bad)}
+.modal{position:fixed;inset:0;background:rgba(74,16,48,.7);display:none;align-items:center;justify-content:center;padding:16px;z-index:5}
+.modal.on{display:flex}
+.modal .q{max-width:640px;width:100%;max-height:90%;overflow:auto}
+.end{text-align:center;font-size:28px;padding:20px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<section class="view on" id="home">
+  <div class="home">
+    <div class="big" aria-hidden="true">🌸</div>
+    <h1>Zikir dan Doa Setelah Salat</h1>
+    <p>Belajar bersama Kya · Kelas 2 SD · Akidah Akhlak</p>
+    <div class="menu">
+      <button onclick="show('video')">🎬 Tonton Animasi<small>Arti, adab, bacaan, doa</small></button>
+      <button onclick="show('quiz')">⭐ Kuis Pilihan Ganda<small>Jawab bergiliran</small></button>
+      <button onclick="show('match')">🧩 Cocokkan<small>Pasangkan bacaan dan arti</small></button>
+      <button onclick="show('box')">🎁 Buka Kotak<small>Pilih nomor, jawab soal</small></button>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="video">
+  <div class="top"><button class="alt" onclick="show('home')">🏠 Menu</button><span class="score" id="sc-info"></span></div>
+  <div class="stage" id="stage"></div>
+  <div class="bar"><i id="prog"></i></div>
+  <div class="ctrl">
+    <button class="alt" onclick="go(-1)">⏮ Kembali</button>
+    <button id="pp" onclick="toggle()">⏸ Jeda</button>
+    <button class="alt" onclick="go(1)">Lanjut ⏭</button>
+    <button class="alt" onclick="speak()">🔊 Bacakan</button>
+    <button class="alt" onclick="show('quiz')">Main Game ➜</button>
+  </div>
+</section>
+
+<section class="view" id="quiz">
+  <div class="top"><button class="alt" onclick="show('home')">🏠 Menu</button><span class="score" id="qscore"></span></div>
+  <div class="q" id="qbox"></div>
+</section>
+
+<section class="view" id="match">
+  <div class="top"><button class="alt" onclick="show('home')">🏠 Menu</button><span class="score" id="mscore"></span></div>
+  <div class="q"><h2>Pilih satu di kiri, lalu pasangannya di kanan</h2>
+  <div class="cols"><div id="ml"></div><div id="mr"></div></div>
+  <div class="fb" id="mfb"></div><button class="alt" onclick="initMatch()">🔄 Main lagi</button></div>
+</section>
+
+<section class="view" id="box">
+  <div class="top"><button class="alt" onclick="show('home')">🏠 Menu</button><span class="score" id="bscore"></span></div>
+  <div class="q"><h2>Pilih nomor kotak</h2><div class="boxes" id="boxes"></div>
+  <div style="margin-top:16px"><button class="alt" onclick="initBox()">🔄 Main lagi</button></div></div>
+  <div class="modal" id="modal"><div class="q" id="mq"></div></div>
+</section>
+
+</div>
+<script>
+const $=id=>document.getElementById(id);
+function show(v){document.querySelectorAll('.view').forEach(e=>e.classList.toggle('on',e.id===v));stop();
+  if(v==='video'){idx=0;play=true;scene()}if(v==='quiz')initQuiz();if(v==='match')initMatch();if(v==='box')initBox();window.scrollTo(0,0)}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let ac;function beep(ok){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();const o=ac.createOscillator(),g=ac.createGain();o.connect(g);g.connect(ac.destination);o.frequency.value=ok?880:220;g.gain.value=.12;o.start();o.stop(ac.currentTime+(ok?.25:.35))}catch(e){}}
+
+/* ---------- Kya ---------- */
+const kya=(pray)=>`<svg viewBox="0 0 120 160" class="${pray?'pray':''}" aria-label="Kya">
+<path d="M28 160 Q30 98 60 96 Q90 98 92 160Z" fill="#F06292"/>
+<circle cx="60" cy="52" r="40" fill="#E91E63"/>
+<circle cx="60" cy="58" r="27" fill="#FFDDBF"/>
+<ellipse class="eye" cx="50" cy="56" rx="3.5" ry="4.5" fill="#4A1030"/><ellipse class="eye" cx="70" cy="56" rx="3.5" ry="4.5" fill="#4A1030"/>
+<circle cx="45" cy="66" r="4" fill="#FF9DB8" opacity=".7"/><circle cx="75" cy="66" r="4" fill="#FF9DB8" opacity=".7"/>
+<path d="M52 68 Q60 76 68 68" stroke="#4A1030" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g class="hand l" style="transform-box:fill-box"><circle cx="30" cy="124" r="9" fill="#FFDDBF"/></g>
+<g class="hand r" style="transform-box:fill-box"><circle cx="90" cy="124" r="9" fill="#FFDDBF"/></g></svg>`;
+
+/* ---------- Video / animasi ---------- */
+const Z=[['سُبْحَانَ اللّٰهِ','Subhanallah','Maha Suci Allah','Tasbih'],['اَلْحَمْدُ لِلّٰهِ','Alhamdulillah','Segala puji bagi Allah','Tahmid'],['اللّٰهُ أَكْبَرُ','Allahu Akbar','Allah Maha Besar','Takbir'],['أَسْتَغْفِرُ اللّٰهَ','Astaghfirullah','Aku mohon ampun kepada Allah','Istigfar']];
+const S=[
+ {t:'Halo, aku Kya! 👋',n:'Halo teman-teman, aku Kya. Aku baru selesai salat. Zikir artinya mengingat Allah. Doa artinya meminta dan berterima kasih kepada Allah.',d:14,
+  h:()=>`<div>${kya(false)}</div><div><h2>Halo, aku Kya! 👋</h2><div class="say">🌙 <b>Zikir</b> = mengingat Allah<br>🤲 <b>Doa</b> = meminta dan bersyukur kepada Allah</div></div>`},
+ {t:'Adab zikir dan doa',n:'Saat berzikir dan berdoa, duduklah dengan tertib. Suara kita lembut, tidak berteriak. Tangan menadah ke atas. Hati khusyuk.',d:16,
+  h:()=>`<div>${kya(true)}</div><div><h2>Adab zikir dan doa</h2><div class="say">🪑 Duduk tertib dan tenang<br>🤫 Suara lembut, tidak berteriak<br>🤲 Tangan menadah saat berdoa<br>💗 Khusyuk, hati fokus kepada Allah</div></div>`},
+ {t:'Ayo berzikir!',n:'Ayo ikuti Kya. Subhanallah. Alhamdulillah. Allahu Akbar. Astaghfirullah. Ulangi pelan-pelan ya!',d:24,
+  h:()=>`<div>${kya(false)}</div><div><h2>Ayo berzikir bersama! 🎵</h2><div class="zk">${Z.map((z,i)=>`<div id="z${i}"><div class="ar" style="border:0;opacity:1;background:none;padding:0;transform:none;box-shadow:none;animation:none">${z[0]}</div><b>${z[1]}</b><br><small>${z[2]}</small></div>`).join('')}</div></div>`,
+  run:()=>{[0,1,2,3].forEach(i=>T.push(setTimeout(()=>{document.querySelectorAll('.zk>div').forEach((e,j)=>e.classList.toggle('hi',i===j))},i*5500+500)))}},
+ {t:'Doa pendek setelah salat',n:'Doa setelah salat. Rabbana atina fid dunya hasanah, wa fil akhirati hasanah, wa qina adzaban nar. Artinya: Ya Allah, beri kami kebaikan di dunia dan akhirat.',d:20,
+  h:()=>`<div>${kya(true)}</div><div><h2>Doa pendek 🤲</h2><div class="ar">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</div><div class="say">Ya Allah, berilah kami kebaikan di dunia dan di akhirat.</div></div>`},
+ {t:'Biasakan setiap selesai salat',n:'Mari biasakan zikir dan berdoa setiap selesai salat. Ucapkan terima kasih dan harapan kita kepada Allah. Sekarang, ayo main game!',d:12,
+  h:()=>`<div>${kya(false)}</div><div><h2>Ayo biasakan! 🌟</h2><div class="say">🙏 Zikir dan doa setiap selesai salat<br>💖 Bersyukur kepada Allah Swt.<br>✨ Berharap yang baik kepada Allah Swt.</div><p><button onclick="show('quiz')">⭐ Main Game</button></p></div>`}
+];
+let idx=0,play=true,T=[];
+function stop(){T.forEach(clearTimeout);T=[];try{speechSynthesis.cancel()}catch(e){}}
+function scene(){stop();const s=S[idx];$('stage').innerHTML=s.h();$('sc-info').textContent=`Bagian ${idx+1} dari ${S.length}: ${s.t}`;
+  const p=$('prog');p.classList.remove('run');void p.offsetWidth;p.style.setProperty('--d',s.d+'s');p.classList.add('run');p.style.animationPlayState=play?'running':'paused';
+  if(s.run)s.run();if(play&&idx<S.length-1)T.push(setTimeout(()=>go(1),s.d*1000));$('pp').textContent=play?'⏸ Jeda':'▶ Putar'}
+function go(d){idx=Math.max(0,Math.min(S.length-1,idx+d));scene()}
+function toggle(){play=!play;scene()}
+function speak(){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(S[idx].n);u.lang='id-ID';u.rate=.85;speechSynthesis.speak(u)}catch(e){}}
+
+/* ---------- Soal ---------- */
+const Q=[
+ ['Zikir artinya …',['Mengingat Allah','Bermain bersama','Tidur siang'],0],
+ ['Doa artinya …',['Berlari di masjid','Meminta dan bersyukur kepada Allah','Menggambar'],1],
+ ['Bacaan tasbih adalah …',['Alhamdulillah','Allahu Akbar','Subhanallah'],2],
+ ['Alhamdulillah artinya …',['Segala puji bagi Allah','Allah Maha Besar','Aku mohon ampun'],0],
+ ['Bacaan takbir adalah …',['Astaghfirullah','Allahu Akbar','Subhanallah'],1],
+ ['Astaghfirullah kita baca untuk …',['Meminta ampun kepada Allah','Memanggil teman','Menyanyi keras'],0],
+ ['Saat berdoa, tangan kita …',['Dilambaikan','Menutup telinga','Menadah ke atas'],2],
+ ['Saat berzikir, suara kita …',['Lembut dan tenang','Berteriak','Sambil bercanda'],0]
+];
+function ask(q,box,cb){const o=shuffle(q[1].map((t,i)=>({t,ok:i===q[2]})));
+  box.innerHTML=`<h2>${q[0]}</h2><div class="opts">${o.map((x,i)=>`<button data-i="${i}">${x.t}</button>`).join('')}</div><div class="fb"></div>`;
+  let locked=false;box.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{if(locked)return;const x=o[b.dataset.i];
+    if(x.ok){locked=true;b.classList.add('right');beep(1);box.querySelector('.fb').textContent='Benar! Hebat! 🎉';setTimeout(()=>cb(true),1100)}
+    else{b.classList.add('wrong');beep(0);b.disabled=true;box.querySelector('.fb').textContent='Ayo coba lagi 💪'}})}
+let qi=0,qs=0,qo=[];
+function initQuiz(){qi=0;qs=0;qo=shuffle(Q);nextQ()}
+function nextQ(){$('qscore').textContent=`Soal ${Math.min(qi+1,qo.length)}/${qo.length} · Bintang ⭐ ${qs}`;
+  if(qi>=qo.length){$('qbox').innerHTML=`<div class="end">🎉<br>Bintang kamu: ⭐ ${qs} dari ${qo.length}<p><button onclick="initQuiz()">🔄 Main lagi</button> <button class="alt" onclick="show('home')">🏠 Menu</button></p></div>`;return}
+  ask(qo[qi],$('qbox'),()=>{qs++;qi++;nextQ()})}
+
+/* ---------- Cocokkan ---------- */
+const M=[['Zikir','Mengingat Allah'],['Doa','Meminta dan bersyukur'],['Tasbih','Subhanallah'],['Tahmid','Alhamdulillah'],['Takbir','Allahu Akbar'],['Istigfar','Astaghfirullah']];
+let sel=null,md=0;
+function initMatch(){sel=null;md=0;$('mfb').textContent='';$('mscore').textContent=`Pasangan 0/${M.length}`;
+  $('ml').innerHTML=M.map((m,i)=>`<button data-k="${i}">${m[0]}</button>`).join('');
+  $('mr').innerHTML=shuffle(M.map((m,i)=>[m[1],i])).map(m=>`<button data-k="${m[1]}">${m[0]}</button>`).join('');
+  document.querySelectorAll('#ml button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#ml button').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');sel=b});
+  document.querySelectorAll('#mr button').forEach(b=>b.onclick=()=>{if(!sel){$('mfb').textContent='Pilih yang kiri dulu ya 👈';return}
+    if(sel.dataset.k===b.dataset.k){sel.className='done';b.className='done';sel=null;md++;beep(1);$('mscore').textContent=`Pasangan ${md}/${M.length}`;$('mfb').textContent=md===M.length?'🎉 Semua cocok! Hebat!':'Benar! 🎉'}
+    else{beep(0);$('mfb').textContent='Belum cocok, coba lagi 💪'}})}
+
+/* ---------- Buka kotak ---------- */
+let bs=0;
+function initBox(){bs=0;$('bscore').textContent='Bintang ⭐ 0';const b=$('boxes');b.innerHTML=Q.map((q,i)=>`<button data-i="${i}">${i+1}</button>`).join('');
+  b.querySelectorAll('button').forEach(x=>x.onclick=()=>{const i=+x.dataset.i;$('modal').classList.add('on');
+    ask(Q[i],$('mq'),()=>{$('modal').classList.remove('on');x.classList.add('ok');x.textContent='⭐';x.disabled=true;bs++;$('bscore').textContent='Bintang ⭐ '+bs;if(bs===Q.length)$('bscore').textContent='🎉 Semua kotak terbuka! ⭐ '+bs})})}
+</script>
+</body>
+</html>

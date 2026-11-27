@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE4F0" />
+      <stop offset="55%" stop-color="#F7EAEF" />
+      <stop offset="100%" stop-color="#E7D8EC" />
+    </linearGradient>
+    <radialGradient id="hijabGrad" cx="40%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#F8A5C2" />
+      <stop offset="60%" stop-color="#E66793" />
+      <stop offset="100%" stop-color="#C44569" />
+    </radialGradient>
+    <radialGradient id="faceGrad" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFF0E1" />
+      <stop offset="70%" stop-color="#FAD7BC" />
+      <stop offset="100%" stop-color="#E7B390" />
+    </radialGradient>
+  </defs>
+
+  <!-- Rounded App Icon Base -->
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="url(#bgGrad)" />
+
+  <!-- Subtle Inner Cream Ring -->
+  <circle cx="256" cy="264" r="196" fill="#FFFFFF" opacity="0.72" />
+  <circle cx="256" cy="264" r="196" fill="none" stroke="#CFAF8B" stroke-width="14" />
+  <circle cx="256" cy="264" r="196" fill="none" stroke="#8D6E63" stroke-width="8" stroke-dasharray="10 14" opacity="0.35" />
+
+  <!-- Golden Crescent & Star Emblem Top-Right -->
+  <path d="M388 86 A36 36 0 1 0 418 134 A28 28 0 1 1 388 86 Z" fill="#F4B936" />
+  <path d="M418 92 L423 103 L435 105 L426 113 L428 125 L418 119 L408 125 L410 113 L401 105 L413 103 Z" fill="#F4B936" />
+
+  <!-- Cute Sparkle Top-Left -->
+  <path d="M104 102 L109 114 L121 119 L109 124 L104 136 L99 124 L87 119 L99 114 Z" fill="#E66793" opacity="0.8" />
+
+  <!-- Kya Tunic -->
+  <path d="M168 424 C172 332 196 296 256 296 C316 296 340 332 344 424 Q256 442 168 424 Z" fill="#DE6489" />
+
+  <!-- Kya Hijab -->
+  <path d="M148 240 C144 132 194 94 256 94 C318 94 368 132 364 240 C360 304 320 340 256 340 C192 340 152 304 148 240 Z" fill="url(#hijabGrad)" />
+
+  <!-- Hijab Inner Rim -->
+  <ellipse cx="256" cy="204" rx="78" ry="78" fill="#FCE4EC" />
+
+  <!-- Kya Face -->
+  <circle cx="256" cy="210" r="65" fill="url(#faceGrad)" />
+
+  <!-- Hijab Wrap Across Neck -->
+  <path d="M156 272 Q242 318 354 258 Q352 312 266 332 Q180 332 156 272 Z" fill="#D65A7E" />
+
+  <!-- Floral Pin -->
+  <g transform="translate(322, 152)">
+    <circle cx="0" cy="-10" r="8" fill="#FDE047" />
+    <circle cx="10" cy="0" r="8" fill="#FDE047" />
+    <circle cx="0" cy="10" r="8" fill="#FDE047" />
+    <circle cx="-10" cy="0" r="8" fill="#FDE047" />
+    <circle cx="0" cy="0" r="6" fill="#F59E0B" />
+  </g>
+
+  <!-- Happy Crescent Eyes -->
+  <path d="M214 206 Q226 190 238 206" fill="none" stroke="#3E2723" stroke-width="8" stroke-linecap="round" />
+  <path d="M274 206 Q286 190 298 206" fill="none" stroke="#3E2723" stroke-width="8" stroke-linecap="round" />
+
+  <!-- Rosy Cheeks -->
+  <ellipse cx="204" cy="228" rx="14" ry="8" fill="#F08A9D" opacity="0.6" />
+  <ellipse cx="308" cy="228" rx="14" ry="8" fill="#F08A9D" opacity="0.6" />
+
+  <!-- Smile -->
+  <path d="M236 234 Q256 254 276 234" fill="none" stroke="#3E2723" stroke-width="7" stroke-linecap="round" />
+
+  <!-- Raised Praying Hands -->
+  <path d="M178 342 Q172 288 214 272" fill="none" stroke="#DE6489" stroke-width="32" stroke-linecap="round" />
+  <path d="M334 342 Q340 288 298 272" fill="none" stroke="#DE6489" stroke-width="32" stroke-linecap="round" />
+  <ellipse cx="234" cy="272" rx="22" ry="17" transform="rotate(-14 234 272)" fill="url(#faceGrad)" />
+  <ellipse cx="278" cy="272" rx="22" ry="17" transform="rotate(14 278 272)" fill="url(#faceGrad)" />
+</svg>

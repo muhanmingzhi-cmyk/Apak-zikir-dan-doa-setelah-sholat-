@@ -1,0 +1,6 @@
+{
+  "name": "Zikir dan Doa Setelah Salat bersama Kya",
+  "description": "Media pembelajaran interaktif Akidah Akhlak Kelas 2 SD tentang zikir dan doa setelah salat bersama Kya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
